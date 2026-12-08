@@ -1,0 +1,246 @@
+/* Primitive */
+:root {
+  --color-white-100: #ffffff;
+  --color-white-40: #ffffff66;
+  --color-white-12: #ffffff1f;
+  --color-white-24: #ffffff3d;
+  --color-black-100: #000000;
+  --color-black-05: #0000000d;
+  --color-black-18: #0000002e;
+  --color-gray-100: #eaeaea;
+  --color-gray-600: #595959;
+  --color-gray-300: #b3b3b3;
+  --color-gray-900: #1a1a1a;
+  --color-yellow-200: #f5e79d;
+  --color-green-200: #b3f2bd;
+  --color-blue-200: #bfe2ff;
+  --space-100: 4px;
+  --space-200: 8px;
+  --space-400: 16px;
+  --radius-full: 999px;
+  --size-touch: 44px;
+  --size-control: 52px;
+  --space-50: 2px;
+  --space-150: 6px;
+  --radius-lg: 28px;
+  --size-overlay: 240px;
+  --color-blue-100: #cfe3ee;
+  --color-white-0: #ffffff00;
+  --color-white-03: #ffffff08;
+  --color-white-08: #ffffff14;
+  --color-white-10: #ffffff1a;
+  --color-white-50: #ffffff80;
+  --color-white-70: #ffffffb3;
+  --color-white-90: #ffffffe6;
+  --color-black-08: #00000014;
+  --color-black-10: #0000001a;
+  --space-75: 3px;
+  --space-250: 10px;
+  --space-700: 28px;
+  --radius-xl: 32px;
+  --size-9: 9px;
+  --size-16: 16px;
+  --size-48: 48px;
+  --size-64: 64px;
+  --size-67: 67px;
+  --size-68: 68px;
+  --size-80: 80px;
+  --size-125: 125px;
+  --size-147: 147px;
+  --size-177: 177px;
+  --border-200: 2px;
+  --blur-100: 4px;
+  --blur-150: 6px;
+  --blur-350: 14px;
+  --font-size-300: 14px;
+  --font-size-400: 16px;
+  --leading-100: 1;
+  --leading-115: 1.15;
+  --line-height-400: 16px;
+  --line-height-600: 24px;
+  --weight-500: 500;
+  --weight-600: 600;
+  --opacity-40: 0.4;
+  --duration-1200: 1.2s;
+}
+
+/* Semantic · Light */
+:root {
+  --color-surface-page: var(--color-gray-100); /* #eaeaea */
+  --color-surface-card: var(--color-white-40); /* #ffffff66 */
+  --color-surface-control: var(--color-white-100); /* #ffffff */
+  --color-surface-muted: var(--color-black-05); /* #0000000d */
+  --color-surface-glass: var(--color-black-05); /* #0000000d */
+  --color-text-main: var(--color-black-100); /* #000000 */
+  --color-text-secondary: var(--color-gray-600); /* #595959 */
+  --color-feedback-info: var(--color-blue-200); /* #bfe2ff */
+  --color-feedback-on-info: var(--color-black-100); /* #000000 */
+  --color-feedback-success: var(--color-green-200); /* #b3f2bd */
+  --color-feedback-on-success: var(--color-black-100); /* #000000 */
+  --color-feedback-warning: var(--color-yellow-200); /* #f5e79d */
+  --color-feedback-on-warning: var(--color-black-100); /* #000000 */
+  --spacing-card-padding: var(--space-200); /* 8px */
+  --spacing-card-gap: var(--space-200); /* 8px */
+  --spacing-control-gap: var(--space-100); /* 4px */
+  --shape-card-radius: var(--radius-full); /* 999px */
+  --sizing-target-min: var(--size-touch); /* 44px */
+  --sizing-control-height: var(--size-control); /* 52px */
+  --spacing-compact-inset: var(--space-100); /* 4px */
+  --spacing-compact-tile-top: var(--space-50); /* 2px */
+  --spacing-compact-tile-bottom: var(--space-150); /* 6px */
+  --shape-compact-radius: var(--radius-lg); /* 28px */
+  --shape-overlay-radius: var(--radius-lg); /* 28px */
+  --sizing-overlay-width: var(--size-overlay); /* 240px */
+  --color-surface-overlay: var(--color-blue-100); /* #cfe3ee */
+  --color-text-on-overlay: var(--color-black-100); /* #000000 */
+  --color-effect-ring: var(--color-white-50); /* #ffffff80 */
+  --color-effect-glass-from: var(--color-black-05); /* #0000000d */
+  --color-effect-glass-to: var(--color-white-08); /* #ffffff14 */
+  --color-effect-glass-glow: var(--color-white-12); /* #ffffff1f */
+  --color-effect-edge-top: var(--color-white-70); /* #ffffffb3 */
+  --color-effect-edge-clear: var(--color-white-0); /* #ffffff00 */
+  --color-effect-edge-bottom: var(--color-white-90); /* #ffffffe6 */
+  --color-effect-shade: var(--color-black-08); /* #00000014 */
+  --color-effect-stroke-light: var(--color-white-10); /* #ffffff1a */
+  --color-effect-stroke-dark: var(--color-black-10); /* #0000001a */
+  --effect-blur-backdrop: var(--blur-100); /* 4px */
+  --effect-blur-glow: var(--blur-150); /* 6px */
+  --effect-blur-shade: var(--blur-350); /* 14px */
+  --effect-offset-shade: var(--space-200); /* 8px */
+  --sizing-verdict-min: var(--size-147); /* 147px */
+  --spacing-inset-wide: var(--space-400); /* 16px */
+  --sizing-block-min: var(--size-64); /* 64px */
+  --sizing-row-min: var(--size-68); /* 68px */
+  --sizing-media-default: var(--size-48); /* 48px */
+  --shape-soft-radius: var(--radius-xl); /* 32px */
+  --sizing-label-price: var(--size-125); /* 125px */
+  --sizing-tile-wide: var(--size-177); /* 177px */
+  --spacing-stack-gap: var(--space-100); /* 4px */
+  --spacing-text-clip-fix: var(--space-75); /* 3px */
+  --spacing-help-overlap: var(--space-200); /* 8px */
+  --spacing-help-offset: var(--space-200); /* 8px */
+  --spacing-help-edge: var(--space-100); /* 4px */
+  --spacing-help-stacked: var(--space-250); /* 10px */
+  --spacing-caption-reserve: var(--space-700); /* 28px */
+  --spacing-value-gap: var(--space-100); /* 4px */
+  --spacing-compact-stack-bottom: var(--space-200); /* 8px */
+  --stroke-control-width: var(--border-200); /* 2px */
+  --stroke-focus-width: var(--border-200); /* 2px */
+  --stroke-focus-offset: var(--border-200); /* 2px */
+  --sizing-skeleton-line: var(--size-16); /* 16px */
+  --sizing-skeleton-verdict: var(--size-67); /* 67px */
+  --sizing-skeleton-value: var(--size-80); /* 80px */
+  --text-size-body: var(--font-size-400); /* 16px */
+  --text-size-caption: var(--font-size-300); /* 14px */
+  --text-leading-tight: var(--leading-100); /* 1 */
+  --text-leading-snug: var(--leading-115); /* 1.15 */
+  --text-leading-value: var(--line-height-600); /* 24px */
+  --text-leading-caption: var(--line-height-400); /* 16px */
+  --text-weight-regular: var(--weight-500); /* 500 */
+  --text-weight-strong: var(--weight-600); /* 600 */
+  --state-disabled-opacity: var(--opacity-40); /* 0.4 */
+  --motion-skeleton-duration: var(--duration-1200); /* 1.2s */
+  --spacing-overlay-block: var(--space-200); /* 8px */
+  --spacing-overlay-inline: var(--space-400); /* 16px */
+  --spacing-overlay-offset: var(--space-200); /* 8px */
+  --sizing-overlay-arrow-width: var(--size-16); /* 16px */
+  --sizing-overlay-arrow-height: var(--size-9); /* 9px */
+}
+
+/* Semantic · Dark */
+[data-theme="dark"] {
+  --color-surface-page: var(--color-gray-900); /* #1a1a1a */
+  --color-surface-card: var(--color-white-12); /* #ffffff1f */
+  --color-surface-control: var(--color-white-24); /* #ffffff3d */
+  --color-surface-muted: var(--color-white-12); /* #ffffff1f */
+  --color-surface-glass: var(--color-black-18); /* #0000002e */
+  --color-text-main: var(--color-white-100); /* #ffffff */
+  --color-text-secondary: var(--color-gray-300); /* #b3b3b3 */
+  --color-effect-glass-from: var(--color-white-0); /* #ffffff00 */
+  --color-effect-glass-to: var(--color-white-03); /* #ffffff08 */
+  --color-effect-glass-glow: var(--color-white-0); /* #ffffff00 */
+}
+
+/* Component. Also declared on [data-theme] so nested themes re-resolve */
+:root, [data-theme] {
+  --cpw-card-bg: var(--color-surface-card); /* #ffffff66 */
+  --cpw-card-padding: var(--spacing-card-padding); /* 8px */
+  --cpw-card-gap: var(--spacing-card-gap); /* 8px */
+  --cpw-card-radius: var(--shape-card-radius); /* 999px */
+  --cpw-text-primary: var(--color-text-main); /* #000000 */
+  --cpw-text-muted: var(--color-text-secondary); /* #595959 */
+  --cpw-badge-bg: var(--color-surface-glass); /* #0000000d */
+  --cpw-stepper-bg: var(--color-surface-control); /* #ffffff */
+  --cpw-stepper-gap: var(--spacing-control-gap); /* 4px */
+  --cpw-stepper-size: var(--sizing-control-height); /* 52px */
+  --cpw-help-size: var(--sizing-target-min); /* 44px */
+  --cpw-verdict-bg-alert: var(--color-feedback-warning); /* #f5e79d */
+  --cpw-verdict-text-alert: var(--color-feedback-on-warning); /* #000000 */
+  --cpw-skeleton-bg: var(--color-surface-muted); /* #0000000d */
+  --cpw-verdict-bg-success: var(--color-feedback-success); /* #b3f2bd */
+  --cpw-verdict-text-success: var(--color-feedback-on-success); /* #000000 */
+  --cpw-verdict-bg-unique: var(--color-feedback-info); /* #bfe2ff */
+  --cpw-verdict-text-unique: var(--color-feedback-on-info); /* #000000 */
+  --cpw-compact-block-height: var(--sizing-control-height); /* 52px */
+  --cpw-compact-media-size: var(--sizing-target-min); /* 44px */
+  --cpw-compact-padding: var(--spacing-compact-inset); /* 4px */
+  --cpw-compact-tile-padding-top: var(--spacing-compact-tile-top); /* 2px */
+  --cpw-compact-tile-padding-bottom: var(--spacing-compact-tile-bottom); /* 6px */
+  --cpw-compact-stack-radius: var(--shape-compact-radius); /* 28px */
+  --cpw-tooltip-bg: var(--color-surface-overlay); /* #cfe3ee */
+  --cpw-tooltip-text: var(--color-text-on-overlay); /* #000000 */
+  --cpw-tooltip-width: var(--sizing-overlay-width); /* 240px */
+  --cpw-tooltip-radius: var(--shape-overlay-radius); /* 28px */
+  --cpw-effect-ring: var(--color-effect-ring); /* #ffffff80 */
+  --cpw-effect-glass-from: var(--color-effect-glass-from); /* #0000000d */
+  --cpw-effect-glass-to: var(--color-effect-glass-to); /* #ffffff14 */
+  --cpw-effect-glass-glow: var(--color-effect-glass-glow); /* #ffffff1f */
+  --cpw-effect-edge-top: var(--color-effect-edge-top); /* #ffffffb3 */
+  --cpw-effect-edge-clear: var(--color-effect-edge-clear); /* #ffffff00 */
+  --cpw-effect-edge-bottom: var(--color-effect-edge-bottom); /* #ffffffe6 */
+  --cpw-effect-shade: var(--color-effect-shade); /* #00000014 */
+  --cpw-effect-stroke-light: var(--color-effect-stroke-light); /* #ffffff1a */
+  --cpw-effect-stroke-dark: var(--color-effect-stroke-dark); /* #0000001a */
+  --cpw-effect-backdrop-blur: var(--effect-blur-backdrop); /* 4px */
+  --cpw-effect-glow-blur: var(--effect-blur-glow); /* 6px */
+  --cpw-effect-shade-blur: var(--effect-blur-shade); /* 14px */
+  --cpw-effect-shade-offset: var(--effect-offset-shade); /* 8px */
+  --cpw-verdict-min-width: var(--sizing-verdict-min); /* 147px */
+  --cpw-verdict-padding-end: var(--spacing-inset-wide); /* 16px */
+  --cpw-block-min-height: var(--sizing-block-min); /* 64px */
+  --cpw-row-min-height: var(--sizing-row-min); /* 68px */
+  --cpw-media-size: var(--sizing-media-default); /* 48px */
+  --cpw-radius-soft: var(--shape-soft-radius); /* 32px */
+  --cpw-price-label-width: var(--sizing-label-price); /* 125px */
+  --cpw-tile-wide-width: var(--sizing-tile-wide); /* 177px */
+  --cpw-narrow-gap: var(--spacing-stack-gap); /* 4px */
+  --cpw-label-clip-fix: var(--spacing-text-clip-fix); /* 3px */
+  --cpw-help-overlap: var(--spacing-help-overlap); /* 8px */
+  --cpw-help-offset: var(--spacing-help-offset); /* 8px */
+  --cpw-help-edge: var(--spacing-help-edge); /* 4px */
+  --cpw-help-offset-stacked: var(--spacing-help-stacked); /* 10px */
+  --cpw-caption-reserve: var(--spacing-caption-reserve); /* 28px */
+  --cpw-value-gap: var(--spacing-value-gap); /* 4px */
+  --cpw-compact-stack-bottom: var(--spacing-compact-stack-bottom); /* 8px */
+  --cpw-stepper-border-width: var(--stroke-control-width); /* 2px */
+  --cpw-focus-width: var(--stroke-focus-width); /* 2px */
+  --cpw-focus-offset: var(--stroke-focus-offset); /* 2px */
+  --cpw-skeleton-height: var(--sizing-skeleton-line); /* 16px */
+  --cpw-skeleton-verdict-width: var(--sizing-skeleton-verdict); /* 67px */
+  --cpw-skeleton-value-width: var(--sizing-skeleton-value); /* 80px */
+  --cpw-text-size: var(--text-size-body); /* 16px */
+  --cpw-caption-size: var(--text-size-caption); /* 14px */
+  --cpw-leading-tight: var(--text-leading-tight); /* 1 */
+  --cpw-leading-snug: var(--text-leading-snug); /* 1.15 */
+  --cpw-leading-value: var(--text-leading-value); /* 24px */
+  --cpw-leading-caption: var(--text-leading-caption); /* 16px */
+  --cpw-weight-regular: var(--text-weight-regular); /* 500 */
+  --cpw-weight-strong: var(--text-weight-strong); /* 600 */
+  --cpw-disabled-opacity: var(--state-disabled-opacity); /* 0.4 */
+  --cpw-skeleton-duration: var(--motion-skeleton-duration); /* 1.2s */
+  --cpw-tooltip-padding-block: var(--spacing-overlay-block); /* 8px */
+  --cpw-tooltip-padding-inline: var(--spacing-overlay-inline); /* 16px */
+  --cpw-tooltip-offset: var(--spacing-overlay-offset); /* 8px */
+  --cpw-tooltip-arrow-width: var(--sizing-overlay-arrow-width); /* 16px */
+  --cpw-tooltip-arrow-height: var(--sizing-overlay-arrow-height); /* 9px */
+}

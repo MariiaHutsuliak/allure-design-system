@@ -1,0 +1,8 @@
+/* Atoms / TooltipBubble (ЛР16) */
+.cpw-help { position: relative; }
+.cpw-tooltip { position: absolute; z-index: 2; box-sizing: border-box; width: var(--cpw-tooltip-width); padding: var(--cpw-tooltip-padding-block) var(--cpw-tooltip-padding-inline); border-radius: var(--cpw-tooltip-radius); background: var(--cpw-tooltip-bg); color: var(--cpw-tooltip-text); font: var(--cpw-weight-regular) var(--cpw-caption-size)/var(--cpw-leading-snug) 'Urbanist', system-ui, sans-serif; text-align: left; }
+.cpw-tooltip::before { content: ''; position: absolute; left: calc(var(--arrow-x) - var(--cpw-tooltip-arrow-width) / 2); width: var(--cpw-tooltip-arrow-width); height: var(--cpw-tooltip-arrow-height); background: inherit; } /* 1px заходить під бульбашку, щоб не було щілини */
+.cpw-tooltip--below { margin-top: var(--cpw-tooltip-offset); }
+.cpw-tooltip--below::before { bottom: calc(100% - 1px); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.cpw-tooltip--above { margin-top: calc(-1 * var(--cpw-tooltip-offset)); }
+.cpw-tooltip--above::before { top: calc(100% - 1px); clip-path: polygon(0 0, 100% 0, 50% 100%); }

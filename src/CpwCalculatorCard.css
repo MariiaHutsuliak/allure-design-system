@@ -1,0 +1,84 @@
+.cpw { container-type: inline-size; width: 100%; font-family: 'Urbanist', system-ui, sans-serif; font-weight: var(--cpw-weight-regular); color: var(--cpw-text-primary); text-align: center; }
+.cpw *, .cpw *::before, .cpw *::after { box-sizing: border-box; }
+.cpw__body { display: flex; flex-direction: column; gap: var(--cpw-card-gap); }
+
+.cpw__verdict { align-self: flex-end; display: flex; align-items: center; justify-content: center; gap: var(--cpw-card-gap); min-width: var(--cpw-verdict-min-width); min-height: var(--cpw-block-min-height); padding: var(--cpw-card-padding) var(--cpw-verdict-padding-end) var(--cpw-card-padding) var(--cpw-card-padding); background: var(--cpw-card-bg); border-radius: var(--cpw-card-radius); }
+.cpw__verdict-icon { flex: none; display: grid; place-items: center; width: var(--cpw-media-size); height: var(--cpw-media-size); border-radius: 50%; box-shadow: inset 0 0 0 1px var(--cpw-effect-ring); background: var(--cpw-verdict-bg-success); color: var(--cpw-verdict-text-success); }
+.cpw--alert .cpw__verdict-icon { background: var(--cpw-verdict-bg-alert); color: var(--cpw-verdict-text-alert); }
+.cpw--unique .cpw__verdict-icon { background: var(--cpw-verdict-bg-unique); color: var(--cpw-verdict-text-unique); }
+.cpw__verdict-label { font-size: var(--cpw-text-size); line-height: var(--cpw-leading-tight); text-align: left; white-space: pre-line; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; padding-bottom: var(--cpw-label-clip-fix); margin-bottom: calc(-1 * var(--cpw-label-clip-fix)); }
+
+.cpw__price-row { display: flex; align-items: center; gap: var(--cpw-card-gap); min-height: var(--cpw-row-min-height); padding: var(--cpw-card-padding); background: var(--cpw-card-bg); border-radius: var(--cpw-card-radius); }
+.cpw__price-header { flex: 1 1 0; min-width: 0; display: flex; align-items: center; gap: var(--cpw-card-gap); }
+.cpw__icon-badge { position: relative; flex: none; display: grid; place-items: center; width: var(--cpw-media-size); height: var(--cpw-media-size); border-radius: var(--cpw-radius-soft); background: linear-gradient(135deg, var(--cpw-effect-glass-from), var(--cpw-effect-glass-to)), var(--cpw-badge-bg); -webkit-backdrop-filter: blur(var(--cpw-effect-backdrop-blur)); backdrop-filter: blur(var(--cpw-effect-backdrop-blur)); box-shadow: inset 0 0 var(--cpw-effect-glow-blur) var(--cpw-effect-glass-glow); }
+/* скло (Figma Glass, світло -45°): блиск по краю зверху ліворуч і знизу праворуч */
+.cpw__icon-badge::before { content: ''; position: absolute; inset: 0; border-radius: inherit; padding: 1px; background: linear-gradient(135deg, var(--cpw-effect-edge-top), var(--cpw-effect-edge-clear) 38%, var(--cpw-effect-edge-clear) 62%, var(--cpw-effect-edge-bottom)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+.cpw__price-group { min-width: 0; display: flex; align-items: center; min-height: var(--cpw-help-size); }
+.cpw__price-label { min-width: var(--cpw-price-label-width); /* ширина з Figma: тримає відступ до «?» */ font-size: var(--cpw-text-size); line-height: var(--cpw-leading-snug); text-align: left; }
+.cpw--default .cpw__help--price { margin-left: calc(-1 * var(--cpw-help-overlap)); }
+
+.cpw__help { flex: none; display: grid; place-items: center; width: var(--cpw-help-size); height: var(--cpw-help-size); padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--cpw-text-primary); cursor: pointer; }
+
+.cpw__stepper { flex: none; display: flex; gap: var(--cpw-stepper-gap); }
+.cpw__step { position: relative; display: grid; place-items: center; width: var(--cpw-stepper-size); height: var(--cpw-stepper-size); padding: 0; border: 0; border-radius: 50%; background: var(--cpw-stepper-bg); color: var(--cpw-text-primary); box-shadow: inset 0 calc(-1 * var(--cpw-effect-shade-offset)) var(--cpw-effect-shade-blur) var(--cpw-effect-shade); cursor: pointer; }
+.cpw__step::before { content: ''; position: absolute; inset: 0; border-radius: inherit; padding: var(--cpw-stepper-border-width); background: linear-gradient(var(--cpw-effect-stroke-light), var(--cpw-effect-stroke-dark)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+.cpw__step:disabled { opacity: var(--cpw-disabled-opacity); cursor: default; }
+
+.cpw__metrics { display: flex; gap: var(--cpw-card-gap); }
+.cpw__tile { position: relative; flex: 1 1 0; min-width: 0; min-height: var(--cpw-block-min-height); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: var(--cpw-card-padding); background: var(--cpw-card-bg); border-radius: var(--cpw-card-radius); }
+.cpw__value { max-width: 100%; margin-bottom: var(--cpw-value-gap); font-size: var(--cpw-text-size); line-height: var(--cpw-leading-value); font-weight: var(--cpw-weight-strong); }
+.cpw__value--outfits { font-weight: var(--cpw-weight-regular); }
+.cpw__caption { font-size: var(--cpw-caption-size); line-height: var(--cpw-leading-caption); }
+.cpw--unique .cpw__value { line-height: var(--cpw-leading-caption); }
+.cpw--unique .cpw__help--cpw { top: var(--cpw-help-offset-stacked); }
+.cpw__caption--unique { white-space: pre-line; text-align: left; margin-right: var(--cpw-caption-reserve); }
+.cpw__help--cpw { position: absolute; top: var(--cpw-help-offset); right: var(--cpw-help-edge); }
+.cpw__text { overflow-wrap: anywhere; }
+
+.cpw--disabled .cpw__verdict-icon, .cpw--loading .cpw__stepper { opacity: var(--cpw-disabled-opacity); }
+.cpw--loading .cpw__step:disabled { opacity: 1; }
+.cpw--disabled .cpw__price-label, .cpw--disabled .cpw__value, .cpw--disabled .cpw__caption, .cpw--disabled .cpw__verdict-label { color: var(--cpw-text-muted); }
+
+.cpw__skeleton { display: block; height: var(--cpw-skeleton-height); border-radius: var(--cpw-card-radius); background: linear-gradient(90deg, var(--cpw-skeleton-bg) 25%, transparent 50%, var(--cpw-skeleton-bg) 75%) var(--cpw-skeleton-bg); background-size: 200% 100%; animation: cpw-shimmer var(--cpw-skeleton-duration) linear infinite; }
+.cpw__skeleton--icon { flex: none; width: var(--cpw-media-size); height: var(--cpw-media-size); }
+.cpw__skeleton--verdict { width: var(--cpw-skeleton-verdict-width); }
+.cpw__skeleton--price { width: var(--cpw-price-label-width); max-width: 100%; }
+.cpw__skeleton--value { width: var(--cpw-skeleton-value-width); }
+@keyframes cpw-shimmer { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .cpw__skeleton { animation: none; } }
+
+.cpw button:focus-visible { outline: var(--cpw-focus-width) solid var(--cpw-text-primary); outline-offset: var(--cpw-focus-offset); }
+.cpw__sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* wide: 1200 / 960 */
+@container (min-width: 960px) {
+  .cpw__body { flex-direction: row; align-items: center; }
+  .cpw__price-row { flex: 1 1 0; min-width: 0; }
+  .cpw__verdict { align-self: center; }
+  .cpw__metrics { flex: none; }
+  .cpw__tile { flex: none; width: var(--cpw-tile-wide-width); }
+}
+
+/* narrow: 288 — ціна ліворуч, степпер по центру другим рядком */
+@container (max-width: 357px) {
+  .cpw__price-row { flex-direction: column; align-items: center; gap: var(--cpw-narrow-gap); border-radius: var(--cpw-radius-soft); }
+  .cpw__price-header { flex: none; align-self: stretch; }
+  .cpw__metrics { flex-direction: column; }
+  .cpw__tile { flex: none; }
+  .cpw__help--cpw, .cpw--unique .cpw__help--cpw { top: var(--cpw-help-offset-stacked); right: var(--cpw-help-offset-stacked); }
+}
+
+/* темна тема: тихіше скло задають семантичні токени color.effect.glass-* */
+
+/* size="sm": компактні блоки 52px. Зона натискання кнопок не менша за 44px */
+.cpw--sm .cpw__verdict { min-width: 0; min-height: var(--cpw-compact-block-height); padding-block: var(--cpw-compact-padding); padding-left: var(--cpw-compact-padding); }
+.cpw--sm.cpw--loading .cpw__verdict { min-width: var(--cpw-verdict-min-width); }
+.cpw--sm .cpw__verdict-icon, .cpw--sm .cpw__icon-badge, .cpw--sm .cpw__skeleton--icon, .cpw--sm .cpw__step { width: var(--cpw-compact-media-size); height: var(--cpw-compact-media-size); }
+.cpw--sm .cpw__price-row { min-height: var(--cpw-compact-block-height); padding: var(--cpw-compact-padding); }
+/* асиметричний padding: оптичне центрування літер у плашці */
+.cpw--sm .cpw__tile { min-height: var(--cpw-compact-block-height); padding-top: var(--cpw-compact-tile-padding-top); padding-bottom: var(--cpw-compact-tile-padding-bottom); }
+.cpw--sm .cpw__help--cpw { top: var(--cpw-help-edge); }
+/* sm, 288: степер ближче до ціни, знизу 8px; радіус не ріже кружечок «$» */
+@container (max-width: 357px) {
+  .cpw--sm .cpw__price-row { gap: 0; padding-bottom: var(--cpw-compact-stack-bottom); border-radius: var(--cpw-compact-stack-radius); }
+}

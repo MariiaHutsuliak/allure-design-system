@@ -1,0 +1,21 @@
+{
+ "$description": "Dark theme overrides (semantic level only).",
+ "color": {
+  "surface": {
+   "page": {"$type": "color", "$value": "{color.gray.900}"},
+   "card": {"$type": "color", "$value": "{color.white.12}"},
+   "control": {"$type": "color", "$value": "{color.white.24}"},
+   "muted": {"$type": "color", "$value": "{color.white.12}"},
+   "glass": {"$type": "color", "$value": "{color.black.18}"}
+  },
+  "text": {
+   "main": {"$type": "color", "$value": "{color.white.100}"},
+   "secondary": {"$type": "color", "$value": "{color.gray.300}"}
+  },
+  "effect": {
+   "glass-from": {"$type": "color", "$value": "{color.white.0}"},
+   "glass-to": {"$type": "color", "$value": "{color.white.03}"},
+   "glass-glow": {"$type": "color", "$value": "{color.white.0}"}
+  }
+ }
+}
