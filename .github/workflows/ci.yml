@@ -1,0 +1,49 @@
+name: Design-to-Code checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      # 1. Токени: згенерований tokens.css має збігатися з tokens/*.json
+      - name: Tokens are in sync
+        run: |
+          npm run tokens
+          git diff --exit-code src/styles/tokens.css
+
+      # 2. TypeScript Props API без помилок, збірка проходить
+      - name: Type check and build
+        run: npm run build
+
+      # 3. Code Review: у CSS компонента немає хардкоду кольорів
+      - name: No hardcoded colors in component CSS
+        run: |
+          # дозволені лише технічні маски linear-gradient(#000 0 0)
+          ! grep -hE '#[0-9a-fA-F]{3,8}\b' src/components/CpwCalculatorCard/*.css | sed 's/linear-gradient(#000 0 0)//g' | grep -E '#[0-9a-fA-F]{3,8}\b'
+
+      # 4. Design QA Test Run AL-DQA-01..06 (headless Chromium)
+      - name: Design QA
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+          npx vite preview --port 4173 &
+          sleep 3
+          QA_URL=http://localhost:4173 python3 tests/design-qa.py | tee design-qa.log
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: design-qa-log
+          path: design-qa.log
