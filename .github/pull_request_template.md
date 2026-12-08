@@ -1,6 +1,6 @@
 # feat(cpw-card): compact size `size="sm"` (v1.1)
 
-Гілка: `feat/ds-cpw-card-v1.1-size-sm` · Репозиторій GitHub не використовується: PR оформлено пакетом.
+Гілка: `feat/ds-cpw-card-v1.1-size-sm` · Репозиторій: MariiaHutsuliak/allure-design-system.
 
 ## Summary of Changes
 **Що.** Новий необов'язковий проп `size?: 'md' | 'sm'` (за замовчуванням `md`) і 6 компонентних токенів `--cpw-compact-*`. Також сирі значення CSS винесені в токени (ефекти, розміри, типографіка); вигляд не змінився (172 знімки до і після збігаються).
@@ -20,7 +20,12 @@
 
 ## Visual Diff
 - Playground: https://claude.ai/artifact/D6q8T7UoQaJitgtbjv7gP2 (приватний, доступ за посиланням вмикає авторка).
-- До / Після: `vd_Light.png`, `vd_Dark.png`, `vd_wide.png`, `vd_narrow.png`.
+- До / Після (папка `docs/visual-diff/`):
+
+| Light | Dark |
+|---|---|
+| ![Light](https://raw.githubusercontent.com/MariiaHutsuliak/allure-design-system/feat/ds-cpw-card-v1.1-size-sm/docs/visual-diff/vd_Light.png) | ![Dark](https://raw.githubusercontent.com/MariiaHutsuliak/allure-design-system/feat/ds-cpw-card-v1.1-size-sm/docs/visual-diff/vd_Dark.png) |
+| ![1200px](https://raw.githubusercontent.com/MariiaHutsuliak/allure-design-system/feat/ds-cpw-card-v1.1-size-sm/docs/visual-diff/vd_wide.png) | ![288px](https://raw.githubusercontent.com/MariiaHutsuliak/allure-design-system/feat/ds-cpw-card-v1.1-size-sm/docs/visual-diff/vd_narrow.png) |
 - Figma: секція «ЛР21 · Завдання 6», Version History до і після зміни.
 
 ## Як перевірити в playground
